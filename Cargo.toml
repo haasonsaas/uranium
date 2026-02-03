@@ -57,4 +57,4 @@ hyper = "1.4"
 hex = "0.4"
 
 # Authentication
-jsonwebtoken = "9.3"
+jsonwebtoken = "10.3"
